@@ -1,0 +1,34 @@
+{
+  "name": "root",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*",
+    "app/*"
+  ],
+  "scripts": {
+    "dev:shared": "npm run build --workspace=packages/shared -- --watch",
+    "dev:server": "npm run build:shared && npm run start --workspace=app/server",
+    "dev:client": "npm run build:shared && npm run dev --workspace=app/client",
+    "build:shared": "npm run build --workspace=packages/shared",
+    "build:server": "npm run build:shared && npm run build --workspace=app/server",
+    "build:client": "npm run build:shared && npm run build --workspace=app/client",
+    "test": "npm run test --workspace=app/server"
+  },
+  "overrides": {
+    "uWebSockets.js": "https://codeload.github.com/uNetworking/uWebSockets.js/tar.gz/refs/tags/v20.52.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "pngjs": "^7.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.8",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "inle",
+  "name": "Inle (Floating Lake)",
+  "width": 1280,
+  "height": 720,
+  "description": "Custom tactical layout with precision waypoints and strategic tower pads.",
+  "pathHalfWidth": 26,
+  "lanes": 1
+}

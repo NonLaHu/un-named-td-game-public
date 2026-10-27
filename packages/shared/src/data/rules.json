@@ -1,0 +1,47 @@
+{
+  "economy": {
+    "defenderStartingGold": 337,
+    "attackerStartingGold": 200,
+    "attackerBaseIncome": 2.5,
+    "defenderBaseIncome": 5.0,
+    "attackerUnitIncomeRate": 0.015,
+    "attackerUnitIncomeThreshold": 0.5,
+    "leakPityRate": 0.21,
+    "siegeEndIncomeMultiplier": 2,
+    "siegeEndIncomeWindowSec": 60
+  },
+  "deploy": {
+    "maxBufferUnits": 6,
+    "portalMaxCharges": 3,
+    "portalChargeSec": 25,
+    "staggerSec": 0.3
+  },
+  "deck": {
+    "deckSize": 6
+  },
+  "combat": {
+    "debuffDurationSec": 6,
+    "slowDurationSec": 6,
+    "mentalBreakSlowFactor": 0.8
+  },
+  "match": {
+    "coreHp": 45,
+    "mapRevealDurationSec": 5,
+    "draftDurationSec": -1,
+    "buildingDurationSec": 45,
+    "siegeDurationSec": 180
+  },
+  "wander": {
+    "laneSpread": 0.65,
+    "wobbleMin": 0.08,
+    "wobbleMax": 0.22,
+    "cyclesMin": 1.5,
+    "cyclesMax": 3.5
+  },
+  "constants": {
+    "simTickHz": 20,
+    "mobSpeedJitter": 0.1,
+    "projectileHitRadius": 12,
+    "sellRefundRate": 0.8
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "general",
+  "name": "Royal Bo General",
+  "frames": 4,
+  "cols": 4,
+  "rows": 1,
+  "frameWidth": 800,
+  "frameHeight": 1200,
+  "frameRate": 7,
+  "scale": 0.061,
+  "origin": {
+    "x": 0.5,
+    "y": 0.917
+  },
+  "spritesheetFile": "spritesheet.png",
+  "faceFile": "face.jpg",
+  "walkFrames": {
+    "start": 0,
+    "end": 3
+  }
+}

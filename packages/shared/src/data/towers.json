@@ -1,0 +1,503 @@
+{
+  "cannon": {
+    "id": "cannon",
+    "name": "Cannon",
+    "damageType": "physical",
+    "splashRadius": 75,
+    "tiers": [
+      {
+        "cost": 140,
+        "damage": 24,
+        "range": 110,
+        "fireRate": 0.333333,
+        "projectileSpeed": 300,
+        "damageMax": 36,
+        "special": {
+          "armorPierceRatio": 0.25
+        }
+      },
+      {
+        "cost": 230,
+        "damage": 48,
+        "range": 120,
+        "fireRate": 0.36,
+        "projectileSpeed": 320,
+        "damageMax": 72,
+        "special": {
+          "armorPierceRatio": 0.50
+        }
+      },
+      {
+        "cost": 390,
+        "damage": 96,
+        "range": 135,
+        "fireRate": 0.4,
+        "projectileSpeed": 340,
+        "damageMax": 144,
+        "special": {
+          "armorPierceRatio": 0.75
+        }
+      }
+    ],
+    "onHitEffect": {
+      "type": "slow",
+      "magnitude": 0.25,
+      "durationSec": 1.5
+    },
+    "strongAgainst": [
+      "armor",
+      "high hp"
+    ],
+    "weakAgainst": [
+      "fast units"
+    ]
+  },
+  "archer": {
+    "id": "archer",
+    "name": "Archer Tower",
+    "damageType": "physical",
+    "tiers": [
+      {
+        "cost": 55,
+        "damage": 10,
+        "range": 140,
+        "fireRate": 2,
+        "projectileSpeed": 400,
+        "damageMax": 14,
+        "special": {
+          "windupMaxBonus": 0.40
+        }
+      },
+      {
+        "cost": 105,
+        "damage": 18,
+        "range": 160,
+        "fireRate": 2.15,
+        "projectileSpeed": 430,
+        "damageMax": 26,
+        "special": {
+          "windupMaxBonus": 0.60
+        }
+      },
+      {
+        "cost": 185,
+        "damage": 32,
+        "range": 185,
+        "fireRate": 2.3,
+        "projectileSpeed": 460,
+        "damageMax": 48,
+        "special": {
+          "windupMaxBonus": 0.80
+        }
+      }
+    ],
+    "strongAgainst": [
+      "flying"
+    ],
+    "weakAgainst": [
+      "armor"
+    ]
+  },
+  "bomb": {
+    "id": "bomb",
+    "name": "Bomb Throwing Tower",
+    "damageType": "physical",
+    "splashRadius": 45,
+    "tiers": [
+      {
+        "cost": 110,
+        "damage": 24,
+        "range": 130,
+        "fireRate": 0.5,
+        "projectileSpeed": 280,
+        "damageMax": 36,
+        "special": {
+          "knockbackPx": 15
+        }
+      },
+      {
+        "cost": 190,
+        "damage": 48,
+        "range": 145,
+        "fireRate": 0.55,
+        "projectileSpeed": 300,
+        "damageMax": 72,
+        "special": {
+          "knockbackPx": 25
+        }
+      },
+      {
+        "cost": 320,
+        "damage": 96,
+        "range": 165,
+        "fireRate": 0.6,
+        "projectileSpeed": 320,
+        "damageMax": 144,
+        "special": {
+          "knockbackPx": 35
+        }
+      }
+    ],
+    "strongAgainst": [
+      "groups"
+    ],
+    "weakAgainst": [
+      "high hp",
+      "flying"
+    ]
+  },
+  "bell": {
+    "id": "bell",
+    "name": "Bell Tower",
+    "damageType": "mental",
+    "attackMode": "aoe_pulse",
+    "tiers": [
+      {
+        "cost": 95,
+        "damage": 12,
+        "range": 135,
+        "fireRate": 0.45,
+        "projectileSpeed": 320,
+        "damageMax": 18,
+        "special": {
+          "pulseSlow": 0.15
+        }
+      },
+      {
+        "cost": 165,
+        "damage": 24,
+        "range": 150,
+        "fireRate": 0.5,
+        "projectileSpeed": 350,
+        "damageMax": 36,
+        "special": {
+          "pulseSlow": 0.25
+        }
+      },
+      {
+        "cost": 280,
+        "damage": 48,
+        "range": 170,
+        "fireRate": 0.55,
+        "projectileSpeed": 380,
+        "damageMax": 72,
+        "special": {
+          "pulseSlow": 0.35
+        }
+      }
+    ],
+    "strongAgainst": [
+      "groups"
+    ],
+    "weakAgainst": [
+      "mental resist",
+      "high hp"
+    ]
+  },
+  "spear": {
+    "id": "spear",
+    "name": "Spear Tower",
+    "damageType": "physical",
+    "tiers": [
+      {
+        "cost": 45,
+        "damage": 8,
+        "range": 125,
+        "fireRate": 1,
+        "projectileSpeed": 350,
+        "damageMax": 12,
+        "special": {
+          "bleedTotalDamage": 5
+        }
+      },
+      {
+        "cost": 85,
+        "damage": 16,
+        "range": 140,
+        "fireRate": 1.1,
+        "projectileSpeed": 375,
+        "damageMax": 24,
+        "special": {
+          "bleedTotalDamage": 12
+        }
+      },
+      {
+        "cost": 150,
+        "damage": 30,
+        "range": 160,
+        "fireRate": 1.2,
+        "projectileSpeed": 400,
+        "damageMax": 46,
+        "special": {
+          "bleedTotalDamage": 20
+        }
+      }
+    ],
+    "strongAgainst": [
+      "armor",
+      "flying"
+    ],
+    "weakAgainst": [
+      "fast",
+      "high hp",
+      "groups"
+    ],
+    "armorPenetration": 0.5
+  },
+  "gun": {
+    "id": "gun",
+    "name": "Gun Tower",
+    "damageType": "physical",
+    "tiers": [
+      {
+        "cost": 130,
+        "damage": 30,
+        "range": 210,
+        "fireRate": 1,
+        "projectileSpeed": 520,
+        "damageMax": 46,
+        "special": {
+          "prioritizeSupport": true,
+          "bonusGoldOnKill": 1
+        }
+      },
+      {
+        "cost": 225,
+        "damage": 58,
+        "range": 240,
+        "fireRate": 1.1,
+        "projectileSpeed": 550,
+        "damageMax": 86,
+        "special": {
+          "prioritizeSupport": true,
+          "bonusGoldOnKill": 2
+        }
+      },
+      {
+        "cost": 385,
+        "damage": 124,
+        "range": 275,
+        "fireRate": 1.2,
+        "projectileSpeed": 580,
+        "damageMax": 186,
+        "special": {
+          "prioritizeSupport": true,
+          "bonusGoldOnKill": 3
+        }
+      }
+    ],
+    "strongAgainst": [
+      "high hp",
+      "armor",
+      "flying"
+    ],
+    "weakAgainst": [
+      "fast",
+      "groups"
+    ]
+  },
+  "water_cannon": {
+    "id": "water_cannon",
+    "name": "Water Cannon",
+    "damageType": "mental",
+    "tiers": [
+      {
+        "cost": 40,
+        "damage": 4,
+        "range": 130,
+        "fireRate": 0.8,
+        "projectileSpeed": 320,
+        "damageMax": 6,
+        "special": {
+          "drenchSlow": 0.15,
+          "drenchVulnerability": 0.15
+        }
+      },
+      {
+        "cost": 75,
+        "damage": 7,
+        "range": 145,
+        "fireRate": 0.9,
+        "projectileSpeed": 340,
+        "damageMax": 10,
+        "special": {
+          "drenchSlow": 0.20,
+          "drenchVulnerability": 0.25
+        }
+      },
+      {
+        "cost": 130,
+        "damage": 12,
+        "range": 160,
+        "fireRate": 1.0,
+        "projectileSpeed": 360,
+        "damageMax": 18,
+        "special": {
+          "drenchSlow": 0.25,
+          "drenchVulnerability": 0.35
+        }
+      }
+    ],
+    "strongAgainst": [
+      "fast units",
+      "armor",
+      "groups"
+    ],
+    "weakAgainst": [
+      "mental resist",
+      "high hp"
+    ]
+  },
+  "chinthe": {
+    "id": "chinthe",
+    "name": "Chinthe Guardian",
+    "damageType": "mental",
+    "tiers": [
+      {
+        "cost": 120,
+        "damage": 30,
+        "range": 150,
+        "fireRate": 0.7,
+        "projectileSpeed": 400,
+        "damageMax": 45,
+        "special": {
+          "knockbackPx": 10,
+          "silenceSec": 1.5
+        }
+      },
+      {
+        "cost": 210,
+        "damage": 58,
+        "range": 170,
+        "fireRate": 0.75,
+        "projectileSpeed": 420,
+        "damageMax": 88,
+        "special": {
+          "knockbackPx": 20,
+          "silenceSec": 2.0
+        }
+      },
+      {
+        "cost": 360,
+        "damage": 118,
+        "range": 190,
+        "fireRate": 0.8,
+        "projectileSpeed": 440,
+        "damageMax": 178,
+        "special": {
+          "knockbackPx": 30,
+          "silenceSec": 2.5
+        }
+      }
+    ],
+    "strongAgainst": [
+      "heavy armor",
+      "high hp"
+    ],
+    "weakAgainst": [
+      "fast swarms",
+      "mental resist"
+    ]
+  },
+  "dragon": {
+    "id": "dragon",
+    "name": "Dragon Tower",
+    "damageType": "mental",
+    "tiers": [
+      {
+        "cost": 150,
+        "damage": 35,
+        "range": 160,
+        "fireRate": 0.7,
+        "projectileSpeed": 380,
+        "damageMax": 55,
+        "special": {
+          "deathExplosionDamage": 40,
+          "deathExplosionRadius": 50
+        }
+      },
+      {
+        "cost": 250,
+        "damage": 70,
+        "range": 180,
+        "fireRate": 0.75,
+        "projectileSpeed": 400,
+        "damageMax": 110,
+        "special": {
+          "deathExplosionDamage": 80,
+          "deathExplosionRadius": 60
+        }
+      },
+      {
+        "cost": 420,
+        "damage": 140,
+        "range": 200,
+        "fireRate": 0.8,
+        "projectileSpeed": 420,
+        "damageMax": 210,
+        "special": {
+          "deathExplosionDamage": 140,
+          "deathExplosionRadius": 75
+        }
+      }
+    ],
+    "strongAgainst": [
+      "groups",
+      "armor"
+    ],
+    "weakAgainst": [
+      "flying",
+      "high hp",
+      "mental resist"
+    ]
+  },
+  "sein_pyaung": {
+    "id": "sein_pyaung",
+    "name": "Sein Pyaung",
+    "damageType": "physical",
+    "tiers": [
+      {
+        "cost": 125,
+        "damage": 36,
+        "range": 220,
+        "fireRate": 0.38,
+        "projectileSpeed": 560,
+        "damageMax": 52,
+        "special": {
+          "armorStripPermanent": 1
+        }
+      },
+      {
+        "cost": 215,
+        "damage": 68,
+        "range": 250,
+        "fireRate": 0.42,
+        "projectileSpeed": 600,
+        "damageMax": 98,
+        "special": {
+          "armorStripPermanent": 2
+        }
+      },
+      {
+        "cost": 370,
+        "damage": 135,
+        "range": 285,
+        "fireRate": 0.48,
+        "projectileSpeed": 640,
+        "damageMax": 195,
+        "special": {
+          "armorStripPermanent": 3
+        }
+      }
+    ],
+    "strongAgainst": [
+      "high hp",
+      "single target",
+      "healers/buffers"
+    ],
+    "weakAgainst": [
+      "fast swarms",
+      "groups"
+    ]
+  }
+}
