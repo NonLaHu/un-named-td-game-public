@@ -6,6 +6,7 @@
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind-v4.3-38bdf8.svg)](https://tailwindcss.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x%2F6.x-3178c6.svg)](https://www.typescriptlang.org/)
 [![Tests Passing](https://img.shields.io/badge/Tests-133%20passing-brightgreen.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An asymmetric, competitive 1v1 real-time multiplayer tower defense game set in the rich historical eras and landscapes of ancient Burma (Bagan, Konbaung, Inle, Mandalay, and beyond). Built from the ground up with **React 19**, **Phaser 3**, and **Colyseus 0.18** within a modular TypeScript monorepo.
 
@@ -457,3 +458,9 @@ All game balance parameters reside in human-readable JSON files inside `packages
 
 - **License:** Proprietary / Unlicensed for commercial use (see repository terms).
 - **Art & Audio:** Hand-crafted 2.5D isometric game assets and cultural motifs inspired by the rich artistic heritage of ancient Myanmar kingdoms.
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
